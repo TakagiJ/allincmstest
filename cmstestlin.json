@@ -1,0 +1,116 @@
+{
+  "id": "wayne_cms_sub_001",
+  "name": "CMS订阅",
+  "description": "CMS接口订阅集合",
+  "updateTime": "2026-04-12T00:00:00.000Z",
+  "websites": [
+
+    {
+        "id": "ck",
+        "name": "CK",
+        "api": "https://www.ckzy1.com/api.php/provide/vod"
+    },
+    {
+        "id": "jkun",
+        "name": "jkun",
+        "api": "https://jkunzyapi.com/api.php/provide/vod"
+    },
+    {
+        "id": "155",
+        "name": "155",
+        "api": "https://155api.com/api.php/provide/vod"
+    },
+    {
+        "id": "lsb",
+        "name": "lsb",
+        "api": "https://apilsbzy1.com/api.php/provide/vod"
+    },
+    {
+        "id": "hsck",
+        "name": "黄色仓库",
+        "api": "https://hsckzy.vip/api.php/provide/vod"
+
+    },
+    {
+        "id": "yutu",
+        "name": "玉兔",
+        "api": "https://yutuzy10.com/api.php/provide/vod"
+
+    },
+    {
+        "id": "msnii",
+        "name": "美少女资源站",
+        "api": "https://www.msnii.com/api/json.php"
+    },
+    {
+        "id": "xrbsp",
+        "name": "淫水机资源站",
+        "api": "https://www.xrbsp.com/api/json.php"
+    },
+    {
+        "id": "gdlsp",
+        "name": "香奶儿资源站",
+        "api": "https://www.gdlsp.com/api/json.php"
+    },
+    {
+        "id": "kxgav",
+        "name": "白嫖资源站",
+        "api": "https://www.kxgav.com/api/json.php"
+    },
+    {
+        "id": "pgxdy",
+        "name": "黄AV资源站",
+        "api": "https://www.pgxdy.com/api/json.php"
+    },
+    {
+        "id": "baiwan",
+        "name": "百万资源",
+        "api": "https://api.bwzyz.com/api.php/provide/vod"
+    },
+    {
+        "id": "madou",
+        "name": "91麻豆",
+        "api": "https://91md.me/api.php/provide/vod"
+    },
+    {
+        "id": "aosika",
+        "name": "奥斯卡资源",
+        "api": "https://aosikazy.com/api.php/provide/vod"
+    },
+    {
+        "id": "naixiang",
+        "name": "奶香香",
+        "api": "https://Naixxzy.com/api.php/provide/vod"
+    },
+    {
+        "id": "senlin",
+        "name": "森林资源",
+        "api": "https://slapibf.com/api.php/provide/vod"
+    },
+    {
+        "id": "fanhao",
+        "name": "番号资源",
+        "api": "http://fhapi9.com/api.php/provide/vod"
+    },
+    {
+        "id": "jingpin",
+        "name": "精品资源",
+        "api": "https://www.jingpinx.com/api.php/provide/vod"
+    },
+    {
+        "id": "shayu",
+        "name": "鲨鱼资源",
+        "api": "https://shayuapi.com/api.php/provide/vod"
+    },
+    {
+        "id": "xiaoji",
+        "name": "小鸡资源",
+        "api": "https://api.xiaojizy.live/provide/vod"
+    },
+    {
+        "id": "xibao",
+        "name": "细胞采集",
+        "api": "https://www.xxibaozyw.com/api.php/provide/vod"
+    }
+]
+}
